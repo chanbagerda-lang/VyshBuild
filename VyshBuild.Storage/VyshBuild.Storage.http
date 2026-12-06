@@ -1,0 +1,6 @@
+@VyshBuild.Storage_HostAddress = http://localhost:5290
+
+GET {{VyshBuild.Storage_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
